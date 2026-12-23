@@ -47,7 +47,7 @@ tags: [investment, nvda, quant, signals, framework]
 
 ### ② 200 日均线偏离 & 12-1 月动量
 - **实测**：SMA20 213.68 / SMA50 220.64 / SMA200 **204.66**；收盘价低于 200 日线 **−11.27%**；12-1 月动量 **−8.60%**。
-- 为什么重要：200 日线是 CTA / 趋势跟踪与风险限额的常见触发条件；跌破会引发**机械性卖盘**，与基本面无关。12-1 动量是学术上最稳健的横截面因子之一（Jegadeesh & Titman 1993；Asness/Moskowitz/Pedersen 2013）。
+- 为什么重要：200 日线是 CTA / [[investment-knowledge-base#趋势跟踪|趋势跟踪]]与风险限额的常见触发条件；跌破会引发**机械性卖盘**，与基本面无关。12-1 动量是学术上最稳健的横截面因子之一（Jegadeesh & Titman 1993；Asness/Moskowitz/Pedersen 2013）。
 - 失效：动量崩溃（momentum crash）在市场由急跌转 V 型反转时最剧烈，需配合波动率管理（Moreira & Muir 2017；Han/Zhou/Zhu 止损规则）。
 
 ### ③ 20 日已实现波动率（年化）与 ATR(14)

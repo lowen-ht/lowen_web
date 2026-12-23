@@ -17,16 +17,21 @@ tags: [investment, glossary, reference, nvda, quant]
 
 ## 快速索引
 
-- **A 宏观与经济学**（13 条）：[[investment-knowledge-base#风险溢价|风险溢价]] · [[investment-knowledge-base#无风险利率|无风险利率]] · [[investment-knowledge-base#贴现率|贴现率]] · [[investment-knowledge-base#实际利率|实际利率]] · [[investment-knowledge-base#CPI|CPI]] · [[investment-knowledge-base#非农就业报告|非农就业报告]] · [[investment-knowledge-base#FOMC|FOMC]] · [[investment-knowledge-base#点阵图|点阵图]] · [[investment-knowledge-base#收益率曲线|收益率曲线]] · [[investment-knowledge-base#系统性风险|系统性风险]] · [[investment-knowledge-base#特质风险|特质风险]] · [[investment-knowledge-base#杠杆与去杠杆|杠杆与去杠杆]] · [[investment-knowledge-base#资本开支|资本开支]]
+- **A 宏观与经济学**（17 条）：[[investment-knowledge-base#风险溢价|风险溢价]] · [[investment-knowledge-base#无风险利率|无风险利率]] · [[investment-knowledge-base#贴现率|贴现率]] · [[investment-knowledge-base#实际利率|实际利率]] · [[investment-knowledge-base#CPI|CPI]] · [[investment-knowledge-base#非农就业报告|非农就业报告]] · [[investment-knowledge-base#FOMC|FOMC]] · [[investment-knowledge-base#点阵图|点阵图]] · [[investment-knowledge-base#收益率曲线|收益率曲线]] · [[investment-knowledge-base#系统性风险|系统性风险]] · [[investment-knowledge-base#特质风险|特质风险]] · [[investment-knowledge-base#杠杆与去杠杆|杠杆与去杠杆]] · [[investment-knowledge-base#资本开支|资本开支]] · [[investment-knowledge-base#政策利率|政策利率]] · [[investment-knowledge-base#加息与降息|加息与降息]] · [[investment-knowledge-base#PCE 通胀|PCE 通胀]] · [[investment-knowledge-base#国债收益率|国债收益率]]
 - **B 财务与估值**（15 条）：[[investment-knowledge-base#市盈率|市盈率]] · [[investment-knowledge-base#前瞻市盈率|前瞻市盈率]] · [[investment-knowledge-base#TTM|TTM]] · [[investment-knowledge-base#NTM|NTM]] · [[investment-knowledge-base#每股收益|每股收益]] · [[investment-knowledge-base#GAAP 与 Non-GAAP|GAAP 与 Non-GAAP]] · [[investment-knowledge-base#财年|财年]] · [[investment-knowledge-base#毛利率|毛利率]] · [[investment-knowledge-base#自由现金流|自由现金流]] · [[investment-knowledge-base#应收账款周转天数|应收账款周转天数]] · [[investment-knowledge-base#供应承诺|供应承诺]] · [[investment-knowledge-base#业绩指引|业绩指引]] · [[investment-knowledge-base#10-Q 与 10-K|10-Q 与 10-K]] · [[investment-knowledge-base#分析师目标价|分析师目标价]] · [[investment-knowledge-base#循环融资|循环融资]]
 - **C 交易机制与市场结构**（15 条）：[[investment-knowledge-base#市价单|市价单]] · [[investment-knowledge-base#限价单|限价单]] · [[investment-knowledge-base#止损单|止损单]] · [[investment-knowledge-base#滑点|滑点]] · [[investment-knowledge-base#买卖价差|买卖价差]] · [[investment-knowledge-base#保证金|保证金]] · [[investment-knowledge-base#做市商|做市商]] · [[investment-knowledge-base#订单流付款|订单流付款]] · [[investment-knowledge-base#T+1 结算|T+1 结算]] · [[investment-knowledge-base#W-8BEN|W-8BEN]] · [[investment-knowledge-base#ETF|ETF]] · [[investment-knowledge-base#盘前盘后交易|盘前盘后交易]] · [[investment-knowledge-base#开盘缺口|开盘缺口]] · [[investment-knowledge-base#收盘对收盘收益|收盘对收盘收益]] · [[investment-knowledge-base#日内收益|日内收益]]
-- **D 统计学与概率**（24 条）：[[investment-knowledge-base#期望值|期望值]] · [[investment-knowledge-base#标准差与方差|标准差与方差]] · [[investment-knowledge-base#概率分布|概率分布]] · [[investment-knowledge-base#条件频率|条件频率]] · [[investment-knowledge-base#基准率|基准率]] · [[investment-knowledge-base#拉普拉斯平滑|拉普拉斯平滑]] · [[investment-knowledge-base#置信区间|置信区间]] · [[investment-knowledge-base#预测区间|预测区间]] · [[investment-knowledge-base#统计显著性|统计显著性]] · [[investment-knowledge-base#多重检验|多重检验]] · [[investment-knowledge-base#过拟合|过拟合]] · [[investment-knowledge-base#样本内与样本外|样本内与样本外]] · [[investment-knowledge-base#校准|校准]] · [[investment-knowledge-base#分辨力|分辨力]] · [[investment-knowledge-base#严格适当评分规则|严格适当评分规则]] · [[investment-knowledge-base#Brier 分数|Brier 分数]] · [[investment-knowledge-base#RPS|RPS]] · [[investment-knowledge-base#方向命中率|方向命中率]] · [[investment-knowledge-base#相关系数|相关系数]] · [[investment-knowledge-base#线性回归|线性回归]] · [[investment-knowledge-base#残差|残差]] · [[investment-knowledge-base#偏度与峰度|偏度与峰度]] · [[investment-knowledge-base#前视偏差|前视偏差]] · [[investment-knowledge-base#幸存者偏差|幸存者偏差]]
+- **D 统计学与概率**（25 条）：[[investment-knowledge-base#期望值|期望值]] · [[investment-knowledge-base#标准差与方差|标准差与方差]] · [[investment-knowledge-base#概率分布|概率分布]] · [[investment-knowledge-base#条件频率|条件频率]] · [[investment-knowledge-base#基准率|基准率]] · [[investment-knowledge-base#拉普拉斯平滑|拉普拉斯平滑]] · [[investment-knowledge-base#置信区间|置信区间]] · [[investment-knowledge-base#预测区间|预测区间]] · [[investment-knowledge-base#统计显著性|统计显著性]] · [[investment-knowledge-base#多重检验|多重检验]] · [[investment-knowledge-base#过拟合|过拟合]] · [[investment-knowledge-base#样本内与样本外|样本内与样本外]] · [[investment-knowledge-base#校准|校准]] · [[investment-knowledge-base#分辨力|分辨力]] · [[investment-knowledge-base#严格适当评分规则|严格适当评分规则]] · [[investment-knowledge-base#Brier 分数|Brier 分数]] · [[investment-knowledge-base#RPS|RPS]] · [[investment-knowledge-base#方向命中率|方向命中率]] · [[investment-knowledge-base#相关系数|相关系数]] · [[investment-knowledge-base#线性回归|线性回归]] · [[investment-knowledge-base#残差|残差]] · [[investment-knowledge-base#偏度与峰度|偏度与峰度]] · [[investment-knowledge-base#前视偏差|前视偏差]] · [[investment-knowledge-base#幸存者偏差|幸存者偏差]] · [[investment-knowledge-base#信噪比|信噪比]]
 - **E 量化指标与算法**（31 条）：[[investment-knowledge-base#简单收益与对数收益|简单收益与对数收益]] · [[investment-knowledge-base#年化|年化]] · [[investment-knowledge-base#简单移动平均线|简单移动平均线]] · [[investment-knowledge-base#指数移动平均线|指数移动平均线]] · [[investment-knowledge-base#Wilder 平滑|Wilder 平滑]] · [[investment-knowledge-base#RSI|RSI]] · [[investment-knowledge-base#MACD|MACD]] · [[investment-knowledge-base#ATR|ATR]] · [[investment-knowledge-base#布林带|布林带]] · [[investment-knowledge-base#已实现波动率|已实现波动率]] · [[investment-knowledge-base#量比|量比]] · [[investment-knowledge-base#ADV20|ADV20]] · [[investment-knowledge-base#OBV|OBV]] · [[investment-knowledge-base#52 周分位|52 周分位]] · [[investment-knowledge-base#Beta|Beta]] · [[investment-knowledge-base#Alpha|Alpha]] · [[investment-knowledge-base#动量|动量]] · [[investment-knowledge-base#超额收益|超额收益]] · [[investment-knowledge-base#最大回撤|最大回撤]] · [[investment-knowledge-base#夏普比率|夏普比率]] · [[investment-knowledge-base#DSR|DSR]] · [[investment-knowledge-base#PBO|PBO]] · [[investment-knowledge-base#VIX|VIX]] · [[investment-knowledge-base#隐含波动率|隐含波动率]] · [[investment-knowledge-base#IV crush|IV crush]] · [[investment-knowledge-base#跨式组合|跨式组合]] · [[investment-knowledge-base#隐含波幅|隐含波幅]] · [[investment-knowledge-base#缺口回补率|缺口回补率]] · [[investment-knowledge-base#PEAD|PEAD]] · [[investment-knowledge-base#倾斜|倾斜]] · [[investment-knowledge-base#预注册|预注册]]
-- **F 回测与研究方法**（10 条）：[[investment-knowledge-base#回测|回测]] · [[investment-knowledge-base#Walk-forward|Walk-forward]] · [[investment-knowledge-base#Purge 与 Embargo|Purge 与 Embargo]] · [[investment-knowledge-base#CPCV|CPCV]] · [[investment-knowledge-base#交易成本|交易成本]] · [[investment-knowledge-base#基点|基点]] · [[investment-knowledge-base#数据窥探偏差|数据窥探偏差]] · [[investment-knowledge-base#买入持有基准|买入持有基准]] · [[investment-knowledge-base#可证伪条件|可证伪条件]] · [[investment-knowledge-base#来源分级|来源分级]]
-- **G 事件、政策与市场微观结构**（16 条）：[[investment-knowledge-base#出口管制|出口管制]] · [[investment-knowledge-base#中期选举|中期选举]] · [[investment-knowledge-base#政策状态机|政策状态机]] · [[investment-knowledge-base#CSP|CSP]] · [[investment-knowledge-base#CUDA|CUDA]] · [[investment-knowledge-base#GPU 架构代号|GPU 架构代号]] · [[investment-knowledge-base#数据中心|数据中心]] · [[investment-knowledge-base#财报|财报]] · [[investment-knowledge-base#CFO Commentary|CFO Commentary]] · [[investment-knowledge-base#GTC|GTC]] · [[investment-knowledge-base#计划内事件|计划内事件]] · [[investment-knowledge-base#费城半导体指数|费城半导体指数]] · [[investment-knowledge-base#负 Gamma|负 Gamma]] · [[investment-knowledge-base#派发|派发]] · [[investment-knowledge-base#空头回补|空头回补]] · [[investment-knowledge-base#拥挤交易|拥挤交易]]
+- **F 回测与研究方法**（13 条）：[[investment-knowledge-base#回测|回测]] · [[investment-knowledge-base#Walk-forward|Walk-forward]] · [[investment-knowledge-base#Purge 与 Embargo|Purge 与 Embargo]] · [[investment-knowledge-base#CPCV|CPCV]] · [[investment-knowledge-base#交易成本|交易成本]] · [[investment-knowledge-base#基点|基点]] · [[investment-knowledge-base#数据窥探偏差|数据窥探偏差]] · [[investment-knowledge-base#买入持有基准|买入持有基准]] · [[investment-knowledge-base#可证伪条件|可证伪条件]] · [[investment-knowledge-base#来源分级|来源分级]] · [[investment-knowledge-base#后见之明偏差|后见之明偏差]] · [[investment-knowledge-base#事件可预判性分级|事件可预判性分级]] · [[investment-knowledge-base#情景树|情景树]]
+- **G 事件、政策与市场微观结构**（23 条）：[[investment-knowledge-base#出口管制|出口管制]] · [[investment-knowledge-base#中期选举|中期选举]] · [[investment-knowledge-base#政策状态机|政策状态机]] · [[investment-knowledge-base#CSP|CSP]] · [[investment-knowledge-base#CUDA|CUDA]] · [[investment-knowledge-base#GPU 架构代号|GPU 架构代号]] · [[investment-knowledge-base#数据中心|数据中心]] · [[investment-knowledge-base#财报|财报]] · [[investment-knowledge-base#CFO Commentary|CFO Commentary]] · [[investment-knowledge-base#GTC|GTC]] · [[investment-knowledge-base#计划内事件|计划内事件]] · [[investment-knowledge-base#费城半导体指数|费城半导体指数]] · [[investment-knowledge-base#负 Gamma|负 Gamma]] · [[investment-knowledge-base#派发|派发]] · [[investment-knowledge-base#空头回补|空头回补]] · [[investment-knowledge-base#拥挤交易|拥挤交易]] · [[investment-knowledge-base#治理风险溢价|治理风险溢价]] · [[investment-knowledge-base#地缘政治风险|地缘政治风险]] · [[investment-knowledge-base#OPEC+|OPEC+]] · [[investment-knowledge-base#关税|关税]] · [[investment-knowledge-base#国会听证会|国会听证会]] · [[investment-knowledge-base#行政命令|行政命令]] · [[investment-knowledge-base#制裁|制裁]]
 - **H 数据与工程口径**（9 条）：[[investment-knowledge-base#OHLCV|OHLCV]] · [[investment-knowledge-base#延时行情|延时行情]] · [[investment-knowledge-base#point-in-time|point-in-time]] · [[investment-knowledge-base#口径元数据|口径元数据]] · [[investment-knowledge-base#数据溯源|数据溯源]] · [[investment-knowledge-base#预测冻结|预测冻结]] · [[investment-knowledge-base#休市日|休市日]] · [[investment-knowledge-base#NYSE 交易日历|NYSE 交易日历]] · [[investment-knowledge-base#EST 与 EDT|EST 与 EDT]]
-- **I 组合与风控**（6 条）：[[investment-knowledge-base#资产配置|资产配置]] · [[investment-knowledge-base#分散化|分散化]] · [[investment-knowledge-base#现代投资组合理论|现代投资组合理论]] · [[investment-knowledge-base#定投|定投]] · [[investment-knowledge-base#仓位管理|仓位管理]] · [[investment-knowledge-base#复利|复利]]
+- **I 组合与风控**（18 条）：[[investment-knowledge-base#资产配置|资产配置]] · [[investment-knowledge-base#分散化|分散化]] · [[investment-knowledge-base#现代投资组合理论|现代投资组合理论]] · [[investment-knowledge-base#定投|定投]] · [[investment-knowledge-base#仓位管理|仓位管理]] · [[investment-knowledge-base#复利|复利]] · [[investment-knowledge-base#摊薄成本|摊薄成本]] · [[investment-knowledge-base#沉没成本谬误|沉没成本谬误]] · [[investment-knowledge-base#处置效应|处置效应]] · [[investment-knowledge-base#锚定|锚定]] · [[investment-knowledge-base#承诺升级|承诺升级]] · [[investment-knowledge-base#空仓检验|空仓检验]] · [[investment-knowledge-base#凯利公式|凯利公式]] · [[investment-knowledge-base#集中度风险|集中度风险]] · [[investment-knowledge-base#风险预算|风险预算]] · [[investment-knowledge-base#保本胜率|保本胜率]] · [[investment-knowledge-base#分批建仓|分批建仓]] · [[investment-knowledge-base#波动率拖累|波动率拖累]]
 - **J 基础市场名词**（14 条）：[[investment-knowledge-base#股票与股权|股票与股权]] · [[investment-knowledge-base#债券|债券]] · [[investment-knowledge-base#指数|指数]] · [[investment-knowledge-base#期权|期权]] · [[investment-knowledge-base#做空与空头|做空与空头]] · [[investment-knowledge-base#多头与仓位|多头与仓位]] · [[investment-knowledge-base#股息|股息]] · [[investment-knowledge-base#市值|市值]] · [[investment-knowledge-base#拆股|拆股]] · [[investment-knowledge-base#现货与期货|现货与期货]] · [[investment-knowledge-base#牛市与熊市|牛市与熊市]] · [[investment-knowledge-base#资产管理规模|资产管理规模]] · [[investment-knowledge-base#LBMA|LBMA]] · [[investment-knowledge-base#SIPC|SIPC]]
+- **K 指数基金与产品本体**（10 条）：[[investment-knowledge-base#标普500指数|标普500指数]] · [[investment-knowledge-base#总回报指数|总回报指数]] · [[investment-knowledge-base#完全复制|完全复制]] · [[investment-knowledge-base#基金份额类别|基金份额类别]] · [[investment-knowledge-base#净值|净值]] · [[investment-knowledge-base#折溢价|折溢价]] · [[investment-knowledge-base#管理费率|管理费率]] · [[investment-knowledge-base#跟踪偏离|跟踪偏离]] · [[investment-knowledge-base#跟踪误差|跟踪误差]] · [[investment-knowledge-base#除息日|除息日]]
+- **L 行为金融与交易行为**（11 条）：[[investment-knowledge-base#过度交易|过度交易]] · [[investment-knowledge-base#过度自信|过度自信]] · [[investment-knowledge-base#控制错觉|控制错觉]] · [[investment-knowledge-base#自我归因偏差|自我归因偏差]] · [[investment-knowledge-base#行动偏误|行动偏误]] · [[investment-knowledge-base#有限注意力|有限注意力]] · [[investment-knowledge-base#博彩偏好|博彩偏好]] · [[investment-knowledge-base#投资者记忆偏差|投资者记忆偏差]] · [[investment-knowledge-base#预先承诺|预先承诺]] · [[investment-knowledge-base#前景理论|前景理论]] · [[investment-knowledge-base#心理账户|心理账户]]
+- **M 交易系统与执行**（10 条）：[[investment-knowledge-base#交易系统|交易系统]] · [[investment-knowledge-base#系统一致性|系统一致性]] · [[investment-knowledge-base#趋势跟踪|趋势跟踪]] · [[investment-knowledge-base#突破|突破]] · [[investment-knowledge-base#假突破|假突破]] · [[investment-knowledge-base#盈亏比|盈亏比]] · [[investment-knowledge-base#资金管理|资金管理]] · [[investment-knowledge-base#参数敏感性|参数敏感性]] · [[investment-knowledge-base#多周期共振|多周期共振]] · [[investment-knowledge-base#夜盘|夜盘]]
+
+
 
 
 ---
@@ -162,6 +167,46 @@ tags: [investment, glossary, reference, nvda, quant]
 **在本板块**：四大 CSP 的季度 capex 是 NVDA 需求侧最重要的一手证据；2026 Q3 同比 +84%~90% 且四家均指引 2027 继续增长，是判断「需求是否被推翻」的关键指标。
 
 **容易错**：capex 是**支出计划**，不等于已确认订单；承诺、在建、已交付要分开看。
+
+### 政策利率
+
+**别名**：Federal Funds Rate、联邦基金利率、政策利率区间、基准利率
+
+**是什么**：央行直接设定的短期利率目标，美国的政策利率由 FOMC 以“联邦基金目标区间”形式公布，例如 3.75%–4.00%。
+
+**在本板块**：政策利率是[[investment-knowledge-base#贴现率|贴现率]]的起点；它通过 2Y/10Y [[investment-knowledge-base#国债收益率|国债收益率]]影响长久期成长股的估值倍数，不改变当期营收。
+
+**容易错**：市场定价 ≠ 央行决定；CME FedWatch 与预测市场都是交易者预期，只有 FOMC 声明才是官方结果。
+
+### 加息与降息
+
+**别名**：Rate Hike、Rate Cut、加息、降息、紧缩周期、宽松周期
+
+**是什么**：央行上调或下调政策利率的动作。加息通常压低估值、提高融资成本；降息通常相反，但对股价并非机械一一对应。
+
+**在本板块**：2026-11 的宏观背景是“是否再加息”而非“何时降息”；周报把 12-04 非农与 12-08/09 FOMC 列为验证窗口，并保留多源概率冲突，不静默取舍。
+
+**容易错**：把“加息预期升温”直接写成“明天会跌”；政策通过折现率与风险偏好传导，时点和幅度都要单独验证。
+
+### PCE 通胀
+
+**别名**：PCE Inflation、Personal Consumption Expenditures、个人消费支出物价指数、核心 PCE
+
+**是什么**：衡量居民消费价格的通胀指标，是美联储更偏好的通胀口径；“核心 PCE”剔除食品与能源。
+
+**在本板块**：PCE 与[[investment-knowledge-base#CPI|CPI]]共同决定[[investment-knowledge-base#FOMC|FOMC]]对通胀的判断，属于周报中的宏观驱动，不是 NVDA 公司层面的财报指标。
+
+**容易错**：整体与核心、同比与环比、实际值与现在预测（nowcast）必须分开；媒体引用常数口径混用。
+
+### 国债收益率
+
+**别名**：Treasury Yield、美债收益率、10 年期国债收益率、2 年期国债收益率
+
+**是什么**：政府债券的相对收益，常用 2 年期反映政策预期、10 年期反映增长与通胀的长期定价。
+
+**在本板块**：它是[[investment-knowledge-base#无风险利率|无风险利率]]与[[investment-knowledge-base#贴现率|贴现率]]的可观测代理；收益率快速上行通常压制高估值成长股。
+
+**容易错**：收益率上行可能来自通胀预期、实际利率或期限溢价，三者对股票的含义不同；单看点数不够。
 
 ---
 
@@ -703,6 +748,18 @@ tags: [investment, glossary, reference, nvda, quant]
 
 **在本板块**：历史比较只用当前标的自身日线，不做全市场选股，因此影响较小；但若未来引入「历史成分股回测」必须处理。
 
+### 信噪比
+
+**别名**：Signal-to-Noise Ratio、SNR、信号噪声比
+
+**是什么**：信号强度与噪声强度的比值；在收益序列中用于衡量「期望」相对于「波动」有多容易被观测到。
+
+**怎么算**：独立同分布下，持有 `T` 期的累计期望约 `μT`、累计波动约 `σ√T`，故 `SNR(T) = μT/(σ√T) = μ√T/σ`，随 `√T` 提升。期望等于 1 个标准差的交叉点为 `T* = (σ/μ)²`；若单期成本为 `c`，改用 `μ_net = μ − c`。
+
+**在本板块**：[[why-retail-overtrade]] §2 用它解释「为什么盯盘看到的波动远大于账户期望」；原文示例 `μ=0.16%/日`、`σ=1.15%/日` 的 `T*≈51.7` 个交易日。统计显著性（约 95% 单侧）需 `T≈(1.96σ/μ)²`，与「期望追平 1 个标准差」不是同一门槛。
+
+**容易错**：把教学参数当可实现收益；忽略交易成本与厚尾、波动聚集，`√T` 在正常市场假设下才成立。
+
 ---
 
 ## E. 量化指标与算法
@@ -1149,6 +1206,36 @@ tags: [investment, glossary, reference, nvda, quant]
 
 **容易错**：C 级不单独作依据；同一数字在不同级别来源冲突时并列展示，不静默取舍。
 
+### 后见之明偏差
+
+**别名**：Hindsight Bias、事后之明、结果偏差、我早就知道、outcome bias
+
+**是什么**：结果揭晓后，人会把事前的不确定感压缩掉，误以为结果当时就很明显；常与「只看见已实现分支」的结果偏差同时出现。
+
+**在本板块**：防法是**信息截断重建**——任何事件分析都必须先写一段「严格只用当时公开信息能得出什么」，再写结果；`sessions/` 的预测冻结 + 只追加结果机制也是同一纪律。11-22 复职案例见 [[2026-11-24-huang-return-predictability]] §3–4。
+
+**容易错**：把事后串起来的因果链当成事前可预测；把「方向对了」等同于「时点和幅度都对了」。三者必须分开评分。
+
+### 事件可预判性分级
+
+**别名**：Predictability Grade、P0/P1/P2/P3、可预判性、事件分级
+
+**是什么**：对事件按「决定性信息何时可得」分级，而不是事后讨论它是否"明显"：`P0` 决定性信息非公开、结果离散跳转；`P1` 方向公开但时点私有；`P2` 官方日期已知、只有幅度与解读未知；`P3` 日期与机制都机械确定。
+
+**在本板块**：写进每条事件的标准字段。P0 的正确输出是**情景清单 + 明确拒绝押注时点与幅度**；P2 才提前写三分支并事后打分。案例见 [[2026-11-24-huang-return-predictability]] §2。
+
+**容易错**：把 P1 的方向判断升级成 P2 的时点判断；把"事后能解释"误当成"事前能预判"。
+
+### 情景树
+
+**别名**：Scenario Tree、情景分支、情景分析、branching scenario
+
+**是什么**：为同一事件事先列出互斥且穷尽的几个结果分支，每个分支配触发条件、影响路径与可验证指标，而不是给出单点预测。
+
+**在本板块**：计划内事件（财报、听证会、FOMC）必须事前写「超预期 / 符合 / 低于预期」三分支；分支在事件前冻结，事件后只对实际发生的分支打分。
+
+**容易错**：分支不互斥（同时写下"监管收紧"和"股价下跌"）；或事件后悄悄删掉没发生的分支，使记录不可证伪。
+
 ---
 
 ## G. 事件、政策与市场微观结构
@@ -1311,6 +1398,76 @@ tags: [investment, glossary, reference, nvda, quant]
 
 **容易错**：拥挤度难以直接观测，常用替代指标（持仓集中度、融资余额、期权偏斜）各有偏差。
 
+### 治理风险溢价
+
+**别名**：Governance Risk Premium、管理层风险折价、key-man risk、创始人风险
+
+**是什么**：市场因关键管理人员缺位、董事会不稳定或合规不确定，对同一现金流给出的更低估值；它不是盈利预测变化，而是折价率变化。
+
+**在本板块**：11-12 至 11-20 的跌幅中，治理不确定性是主因之一；11-23 黄仁勋复职后的 +31.48% 主要是这一折价被移除，属于**重定价而非基本面改善**。判据是毛利率指引、供应承诺与需求侧一手证据是否同步变化。
+
+**容易错**：把折价移除当成成长重新加速；折价可以因一次公告消失，也可以因一次调查回来。
+
+### 地缘政治风险
+
+**别名**：Geopolitical Risk、地缘风险、战争风险、战争风险溢价
+
+**是什么**：战争、军事冲突、制裁、航运中断或外交危机带来的不确定性。它通过能源价格、供应链、通胀预期与风险偏好传导到资产价格。
+
+**在本板块**：11-09 美伊缓和导致油价大跌，是当日大盘反弹的重要背景；周报把霍尔木兹通行量、布伦特价格与 OPEC+ 决定列为可验证指标。
+
+**容易错**：冲突升级不等于油价必然上涨；如果运输流量未受阻，风险溢价可能反而回落。
+
+### OPEC+
+
+**别名**：OPEC、欧佩克、欧佩克+、石油输出国组织
+
+**是什么**：主要产油国组成的产量协调机制，通过会议决定原油产量目标，对油价与通胀预期有系统性影响。
+
+**在本板块**：11-29 部长级会议决定 2027 产量政策，是“油价 → 通胀 → 加息定价 → 成长股估值”链条中的 P2 事件。
+
+**容易错**：会议日期公开不等于产量结果公开；不要把共识产量当成正式决定。
+
+### 关税
+
+**别名**：Tariff、进口关税、关税政策
+
+**是什么**：政府对进口商品征收的税，通常提高进口成本、影响供应链选址与通胀。
+
+**在本板块**：关税与出口管制是两条不同政策链：前者主要影响成本与贸易流向，后者影响技术可得性与许可；两者不可混写。
+
+**容易错**：宣布加征关税 ≠ 立即生效；税目、豁免与生效日期决定实际影响。
+
+### 国会听证会
+
+**别名**：Congressional Hearing、听证会、参议院听证会、众议院听证会
+
+**是什么**：立法机构就特定议题公开听取证词的程序，有日期、主题与证人名单时属于[[investment-knowledge-base#计划内事件|计划内事件]]。
+
+**在本板块**：12-03 参议院银行、住房和城市事务委员会听证会主题为“监督美国出口管制”，目前官网证人仅黄仁勋，可事前写三分支。
+
+**容易错**：听证会不是司法判决；证词、表态与政策文本处于不同层级。
+
+### 行政命令
+
+**别名**：Executive Order、总统行政令、行政令
+
+**是什么**：总统签发的行政指令，可在不经过国会立法的情况下改变政府部门的执行方式，但受法律与司法审查约束。
+
+**在本板块**：特朗普关于 AI 与数据中心的表态属于政策状态机的“表态”层；只有形成行政命令或规则文本，才进入可执行的政策层。
+
+**容易错**：口头支持不等于行政命令；把表态写成已落地政策会高估影响。
+
+### 制裁
+
+**别名**：Sanctions、制裁措施、出口制裁
+
+**是什么**：政府针对国家、实体或个人采取的限制措施，可包括资产冻结、交易限制与技术出口限制。
+
+**在本板块**：制裁通过供应链、能源与许可风险影响整体风险偏好；与 SEC/DOJ 的执法调查是不同性质的事件。
+
+**容易错**：被调查或被列名 ≠ 已违法；制裁范围与豁免条款决定实际经济影响。
+
 ---
 
 ## H. 数据与工程口径
@@ -1467,6 +1624,140 @@ tags: [investment, glossary, reference, nvda, quant]
 
 **容易错**：复利需要时间与稳定再投资，中途大额回撤会显著改变长期结果。
 
+### 摊薄成本
+
+**别名**：Averaging Down、Average Down、向下摊平、摊低均价、补仓摊薄
+
+**是什么**：在价格低于原买入价时继续买入，使持仓的加权平均成本下降。`P̄ = (n0·P0 + m·Pa)/(n0+m)`。
+
+**怎么算**：`P̄` 是 `P0` 与 `Pa` 按股数加权的平均；加倍买入（`m=n0`）时恰为两者的算术中点。
+
+**在本板块**：[[position-decision-framework]] §2.2 证明它只是「按当前价再做一笔新买入」的会计表述；决策恒等式 `Δ = m(PT−Pa)` 中 `P0` 被完全消去。
+
+**容易错**：均价下降不等于风险下降——股数与最大损失同时增加；把「摊回来」当买入理由是沉没成本谬误。
+
+### 沉没成本谬误
+
+**别名**：Sunk Cost Fallacy、沉没成本、沉没成本效应
+
+**是什么**：把已经发生、且无论后续如何选择都无法收回的支出，错误地纳入当前决策。
+
+**在本板块**：已投入本金 `B0 = n0·P0` 在 §2.1 被明确标为沉没成本；§4 L2 的空仓检验就是为消除它而设。
+
+**容易错**：「已经亏了这么多，不能白亏」是典型的沉没成本推理；正确判据是从今天起的期望收益，不是从买入价起的回本幅度。
+
+### 处置效应
+
+**别名**：Disposition Effect
+
+**是什么**：投资者倾向过早卖出盈利持仓、过久持有亏损持仓。源于前景理论的参照点依赖、心理账户与后悔规避（Shefrin & Statman 1985；Odean 1998）。
+
+**在本板块**：§4 L2 与 §7 的偏差检查清单；与沉没成本谬误不同，处置效应不需要新增资金，只影响「是否关闭仓位」。
+
+**容易错**：把「不愿把浮亏变成实亏」当成耐心；Odean 的样本中，被留下的输家后续表现反而更差（历史统计，非对当前持仓的预测）。
+
+### 锚定
+
+**别名**：Anchoring Bias、锚定效应、锚定偏差
+
+**是什么**：判断过度依赖某个先出现的数字，即使该数字与当前价值无关。
+
+**在本板块**：买入价 `P0` 常被误当作「合理价值」；§2.3 的恒等式说明它不参与未来盈亏。也见媒体互斥前瞻市盈率造成的价格锚定。
+
+**容易错**：用「跌了 35% 所以便宜」代替估值口径核验；应先确认财年、EPS 类型与价格时点。
+
+### 承诺升级
+
+**别名**：Escalation of Commitment、加码承诺
+
+**是什么**：在结果不利时反而追加资源，以证明先前决定正确，而非重新评估。
+
+**在本板块**：§7 检查项第 6 条——亏损后是否悄悄调高了单笔风险上限或集中度上限。
+
+**容易错**：把「分批」写成随跌加码且没有总量上限，实质上就是承诺升级；触发价与总股数必须事前冻结。
+
+### 空仓检验
+
+**别名**：Fresh-trade Test、Empty-portfolio Test、空仓测试、重置检验
+
+**是什么**：把「要不要继续持有/加仓」改写成「若今天空仓、只有现金，我会在当前价买入多少股」，从而剥离历史成本的影响。
+
+**在本板块**：§4 L2 是七层过滤器中的关键一层；它与 §2.3 的决策恒等式互为表里。
+
+**容易错**：两个问法给出不同答案时，说明存在锚定或沉没成本推理，此时应退回重做而不是找理由调和。
+
+### 凯利公式
+
+**别名**：Kelly Criterion、Kelly Formula、凯利准则、分数凯利
+
+**是什么**：在可重复、概率已知的正期望赌局中，最大化长期对数财富增长率的投注比例。源于 Kelly (1956)。
+
+**怎么算**：离散 `f* = (p·b − q)/b`；连续 `f* = (μ − r)/σ²`；实务常用分数凯利 `f = k·f*`，`k ∈ [0.25, 0.5]`。
+
+**在本板块**：[[position-decision-framework]] §4 L3 只把它当作「是否明显超额」的上界检查，不用于确定股数。
+
+**容易错**：单一个股的 `p`、`μ`、`σ` 估计误差极大；超过 `2f*` 长期增长率转负；**公式未计交易成本**，把含成本保本胜率代入会得到虚假正仓位。
+
+### 集中度风险
+
+**别名**：Concentration Risk、集中风险、单一标的集中度
+
+**是什么**：单一持仓（或高相关的一组持仓）在组合中占比过高，使特质风险主导组合波动。
+
+**怎么算**：`w = (n0·P + m·Pa)/W ≤ w_max`，反解 `m ≤ (w_max·W − n0·P)/Pa`。
+
+**在本板块**：§4 L4 把它列为**硬约束**，优先级高于任何期望值判断；§6 算例显示 `W` 与 `w_max` 往往比价格更早决定答案。
+
+**容易错**：只数持股数量而不看相关系数；通过指数基金、行业 ETF 或其他账户间接重复持有同一标的。
+
+### 风险预算
+
+**别名**：Risk Budgeting、单笔风险预算、风险预算约束
+
+**是什么**：事前限定单笔决策最多可损失的金额或占组合比例，再由它反推允许的股数。
+
+**怎么算**：`m·(Pa − P_stop) ≤ α·W` ⇒ `m ≤ α·W/(Pa − P_stop)`。
+
+**在本板块**：§4 L4 与集中度约束、现金约束取最小值 `m* = min(…)`；`α` 与 `P_stop` 必须事前设定。
+
+**容易错**：假设止损单必然成交——跳空与盘后流动性会使实际成交价远离 `P_stop`。
+
+### 保本胜率
+
+**别名**：Breakeven Win Rate、盈亏平衡胜率、临界胜率
+
+**是什么**：在给定的上行幅度 `U`、下行幅度 `D` 与成本下，使期望边际价值恰好为零的上行概率。
+
+**怎么算**：零成本 `p* = D/(U+D)`；含双边成本 `p* = (D + 2c·Pa)/(U+D)`。
+
+**在本板块**：§4 L3 用它把「我觉得会涨」转成可比较的门槛；§6 算例中成本把门槛从 44.44% 抬到 44.69%。
+
+**容易错**：`U`、`D` 必须来自显式概率分布而非单点预测；样本 <30 的命中率不得用于校准。
+
+### 分批建仓
+
+**别名**：Scaling In、梯形建仓、分批入场、分批加仓
+
+**是什么**：把计划买入量拆成多笔，按时间或价格条件逐笔执行。
+
+**怎么算**：新增部分均价 `= Σ(mj·Pj)/Σmj`；实际成交股数 `= Σ mj·1{Pj 被触发}`。
+
+**在本板块**：§2.6 区分时间触发与价格触发；§4 L5 引用 Vanguard (2012) 说明分批降低最大回撤而非提高期望收益。
+
+**容易错**：把分批当增强收益；忽略未触发笔数导致实际成交远少于计划；事后上调总量上限。
+
+### 波动率拖累
+
+**别名**：Volatility Drag、Variance Drain、方差损耗
+
+**是什么**：收益波动使几何（复合）增长率低于算术平均增长率的现象，也称 variance drain（Messmore 1995）。
+
+**怎么算**：对数正态近似下 `g ≈ μ − σ²/2`；组合层面 `g_p ≈ μ_p − σ_p²/2`，其中 `σ_p² = wᵀΣw`。
+
+**在本板块**：§5 公式 #12/#13；说明深跌与大波动对长期复利的非线性伤害，也是 §2.4 回撤不对称的根源。
+
+**容易错**：忽略高阶矩与非对数正态；把 `μ` 直接当作长期可实现的复合收益。
+
 ---
 
 ## J. 基础市场名词
@@ -1615,6 +1906,376 @@ tags: [investment, glossary, reference, nvda, quant]
 
 ---
 
+## K. 指数基金与产品本体
+
+> 2026-12-02 随 [[00-VOO-Track|VOO 研究板块]] 新增。这一组概念服务于**指数基金产品层面**的事实登记，与个股研究、组合配置的词条分开；口径分歧以发行人官方文件（A 级）为准。
+
+### 标普500指数
+
+**别名**：S&P 500 Index、S&P 500、SPX、标准普尔500指数
+
+**是什么**：由 S&P Dow Jones Indices 编制、覆盖美国大盘股的市值加权指数，被广泛用作美股市场基准。指数本身**不可直接投资**，只能通过跟踪它的基金或衍生品获得敞口。
+
+**怎么算**：成分股按浮动调整市值加权，成分与权重由指数委员会按方法论调整；常见两种口径——`^GSPC` 为**价格指数**（不含股息），`SPTR` 为**总回报指数**（含股息再投资）。
+
+**在本板块**：VOO 的跟踪基准。[[voo-product-profile|标的档案 §2]] 的官方对照表用的是指数总回报口径；每日跟踪的 [[00-VOO-Daily|价格层同步性检查]] 用的是价格口径，两者不可混用。
+
+**容易错**：把「标普500」当作一只可买卖的基金；或拿 `^GSPC` 的价格收益去对比基金的总回报收益，除息日会系统性错配。
+
+### 总回报指数
+
+**别名**：Total Return Index、SPTR
+
+**是什么**：在价格指数基础上，把成分股现金股息按除息日再投资回指数所得到的收益序列，衡量「持有含分红」的完整回报。
+
+**怎么算**：逐日把成分股派息按权重再投资，得到 `总回报 = 价格变动 + 股息再投资收益`；具体再投资时点与税务假设由指数编制方的方法论规定。
+
+**在本板块**：判断基金跟踪质量的**正确基准**。Vanguard 官方业绩表中的「S&P 500 Index」一列即总回报口径；章程 §3 说明本项目为何拿不到它的日频官方序列，因此不算日度跟踪误差。
+
+**容易错**：与价格指数混用；或用基金的 adjclose 去对比价格指数，两者分红处理不同。
+
+### 完全复制
+
+**别名**：Full Replication、全面复制法
+
+**是什么**：按标的指数的成分与权重持有**全部**成分证券，以最小化复制带来的结构性偏离。与之相对的是抽样/优化复制（只持有代表性样本）和合成复制（用总收益互换换取指数收益）。
+
+**怎么算**：基金持仓权重 ≈ 指数权重；偏离主要来自现金留存、申赎、成分调整时的交易时点与费用，而非选券。
+
+**在本板块**：VOO 采用被动管理、完全复制、保持充分投资（Vanguard 官方资料，A 级，2026-09-30）。这解释了为何其成分股数量（505）与指数（503）接近但不完全相同。
+
+**容易错**：把「完全复制」等同于「零跟踪偏离」——费率、现金拖累与交易摩擦始终存在。IOSCO FR06/13（2013）要求基金披露采用哪种复制方式，合成型还带来对手方风险。
+
+### 基金份额类别
+
+**别名**：Share Class、份额类别
+
+**是什么**：同一投资组合下设的不同份额（如 ETF 份额与共同基金份额），共享底层持仓与业绩，但交易方式、最低投资额、费率与分销渠道不同。
+
+**怎么算**：各类别分别计算净资产与份额净值；**基金净资产合计 = 各份额类别净资产之和**。
+
+**在本板块**：VOO 是 ETF 份额类别，官方披露「ETF 净资产约 $1.03 万亿」与「基金合计约 $1.73 万亿」（2026-09-30）是两个不同分母。引用规模必须写明是哪一层，第三方页面常混用。
+
+**容易错**：把「基金合计规模」当成「ETF 规模」；或把不同份额类别的费率、净值直接比较。
+
+### 净值
+
+**别名**：NAV、基金份额净值
+
+**是什么**：基金资产减去负债后，按份额总数平摊得到的每份价值，通常在交易日结束后按持仓收盘价计算一次。
+
+**怎么算**：`NAV = (基金总资产 − 总负债) / 流通份额总数`；ETF 还有日内参考净值 IIV，用于盘中估算，不等于收盘 NAV。
+
+**在本板块**：净值是判断折溢价与官方跟踪效果的基准。本项目当前**未接入**可核验的日频官方 NAV 序列，因此每日页面的折溢价字段固定留空，不估算。
+
+**容易错**：拿某个第三方页面的一次性 NAV 与另一天的市价相除；或把场内价格波动直接说成「净值偏离」。
+
+### 折溢价
+
+**别名**：Premium/Discount、溢价率、折价率
+
+**是什么**：ETF 二级市场成交价相对其净值的偏离。溢价表示市价高于净值，折价表示低于净值；由供求、时点错配与底层资产停牌等因素造成，通常受申赎套利机制约束。
+
+**怎么算**：`折溢价 = 市价 / 同口径 NAV − 1`，三项输入必须是**同一计价时点**。
+
+**在本板块**：属于交易质量而非跟踪质量。档案 §4 登记了一个疑似跨日错配的第三方案例（价格与 NAV 未必同日），标注「需核实」，不作依据。
+
+**容易错**：时点不对齐就计算；或把折溢价当成管理人跟踪失职的证据——监管投教口径明确区分二者。
+
+### 管理费率
+
+**别名**：Expense Ratio、支出比率
+
+**是什么**：基金每年从资产中计提的运营费用占净资产的比例，含管理费、托管及行政等，直接影响持有人到手回报。
+
+**怎么算**：按日计提、按年披露；`每 $10,000 持仓的年费 ≈ 10,000 × 费率`。它已包含在净值中，不会单独向持有人开票。
+
+**在本板块**：VOO 为 **0.03%/年**（Vanguard 官方，A 级，2026-09-30），每 $10,000 约 $3/年。长期近似关系 `TD ≈ −(费率 + 摩擦) + 证券出借收入 + 其他`，是档案 §2 年化差约 −0.04pp 的主要机制。
+
+**容易错**：只比管理费不看托管费、指数许可费、交易成本与买卖价差；或把「费率低」直接推出「跟踪误差低」。
+
+### 跟踪偏离
+
+**别名**：Tracking Difference、跟踪差异、年化跟踪偏离
+
+**是什么**：某一期内基金回报与基准回报的**差值**，可正可负，反映费用、现金拖累与执行摩擦的净效果。
+
+**怎么算**：`TD_t = R_基金,t − R_基准,t`；长期看 `mean(TD)`。比较时必须同口径：总回报对总回报、同一起止日、同一币种。
+
+**在本板块**：官方业绩表可算「年化/累计总回报之差」（如 10 年 15.29% vs 15.33% = −0.04pp），但那是两个年化数的差，**不是逐期 TD 序列**。
+
+**容易错**：把它与跟踪误差混为一谈；或用价格口径的基金收益去减总回报口径的指数收益。CFA Level II 口径：费用造成的是持续为负的 TD，不必然造成高的 TE。
+
+### 跟踪误差
+
+**别名**：Tracking Error、年化跟踪误差
+
+**是什么**：跟踪偏离序列的**标准差**（通常年化），衡量偏离的波动程度，不反映偏离方向。它是风险/稳定性指标，不是「亏了多少」。
+
+**怎么算**：`TE = std(TD_t) × √年化因子`；需要逐期 TD 序列，样本量与窗口必须声明。合同里常见的「年化跟踪误差 ≤ 2%」属力争目标，不是保证。
+
+**在本板块**：**日度 TE 在本项目不可得**——缺总回报指数日频与官方 NAV 日频；每日页面的「价格层同步差」仅作异常筛查，不得表述为 TE。依据见 [[00-VOO-Track|章程 §3]] 与 ESMA/2012/832 对预期 TE 与年度 TD 分别披露的要求。
+
+**容易错**：把单期差值叫「误差」；把低费率等同于低 TE；或用不同时间窗口的 TE 直接排名。Roll (1992)、Pope & Yadav (1994) 专门讨论 TE 定义与估计偏差（文献需核实原文）。
+
+### 除息日
+
+**别名**：Ex-dividend Date、除息
+
+**是什么**：自该日起买入基金/股票不再享有本期分红，价格会在开盘时按派息金额机械下调。派息金额、登记日与支付日是不同概念。
+
+**怎么算**：理论上 `除息参考价 ≈ 前收盘 − 每股派息`；实际价格同时受市场波动影响。
+
+**在本板块**：VOO 按季度派息（官方）；每日跟踪遇到除息日时，raw close 的机械下调**不是净值损失**，日收益解读必须先查该日是否在 `events.dividends` 中。下一次除息日未公告前保持 `watching`，不预填。
+
+**容易错**：把除息日跌幅当成下跌；或用不含分红的 raw close 序列去评价长期总回报。
+
+---
+
+## L. 行为金融与交易行为
+
+> 这一组解释「知道该少交易，为什么仍做不到」。核心综述见 [[why-retail-overtrade]]；下方词条只给定义与本板块口径，实证数字与来源分级都在该页。
+
+### 过度交易
+
+**别名**：Overtrading、频繁交易、过量交易、过度换手
+
+**是什么**：交易频率与换手率高于理性需求（流动性、避税、再平衡）所能解释的水平，且扣成本后期望为负或不足以补偿风险。
+
+**怎么算**：没有统一阈值；实务用换手率分组的净收益差、主动交易损益归因（成本 / 选股 / 择时）来衡量。本站判据是 `μ_net = μ − c` 与样本稳定性，而非交易笔数本身。
+
+**在本板块**：[[why-retail-overtrade]] 是专题页；[[portfolio-strategy]] 的「少看盘、少交易」是它的策略层表达。
+
+**容易错**：把「交易多」等同于「过度交易」；做市、再平衡与真实信息优势可能使高频行为理性。
+
+### 过度自信
+
+**别名**：Overconfidence、过度自信偏差
+
+**是什么**：高估自身知识精度、能力或相对他人的水平。心理学分为校准误差（overprecision）、优于平均（overplacement）与[[investment-knowledge-base#控制错觉|控制错觉]]三种形式。
+
+**在本板块**：Odean (1998) 模型说明它会推高交易量并降低期望效用；Barber & Odean (2001) 以性别作代理变量的自然实验式检验见 [[why-retail-overtrade]] §3.1。本站 [[lessons]] L-006 用「最大桶概率 >45%」作为过度自信的可机读告警。
+
+**容易错**：把事后高命中率当成能力证明；样本 <30 的命中率不改规则。
+
+### 控制错觉
+
+**别名**：Illusion of Control、控制幻觉
+
+**是什么**：Langer (1975) 提出：人在随机结果中，因熟悉、主动参与或高任务重要性而误以为自己能影响结果。
+
+**在本板块**：盯盘越勤、下单越频繁越容易强化控制感；[[why-retail-overtrade]] §3.1 与 §6「降低观察频率」对应。
+
+**容易错**：「我一直在跟盘」不等于风险控制；观察频率是心理输入，不是信息优势的来源。
+
+### 自我归因偏差
+
+**别名**：Self-attribution Bias、自利归因偏差
+
+**是什么**：把成功归于能力、把失败归于运气或外部因素，从而使自信在盈利后上升、在亏损后下降不足。
+
+**怎么算**：Gervais & Odean (2001) 的动态模型：能力不可直接观测，收益反馈经自我归因放大自信，形成「收益 → 交易 → 更多交易」的正反馈。
+
+**在本板块**：[[why-retail-overtrade]] §3.1、§3.6；与 [[investment-knowledge-base#后见之明偏差|后见之明偏差]]同属复盘防御对象。
+
+**容易错**：用最近几笔盈利评价策略；应看事前冻结的记录与完整样本。
+
+### 行动偏误
+
+**别名**：Action Bias、行动偏差
+
+**是什么**：在「行动」与「不作为」之间，即使不作为的期望结果更好，仍倾向行动——因为不作为事后带来的后悔更强。
+
+**在本板块**：Bar-Eli 等 (2007) 的点球研究（最优站中路，门将却几乎总扑向一侧）见 [[why-retail-overtrade]] §3.2；投资中的对应物是「没信号也下单」。
+
+**容易错**：该证据是跨领域机制类比，不是金融因果的直接证明；引用时须标明。
+
+### 有限注意力
+
+**别名**：Limited Attention、注意力驱动交易、显著性偏差
+
+**是什么**：信息处理容量有限，决策只能在「吸引到注意力」的候选集中进行，而非在全样本中系统筛选。
+
+**在本板块**：Barber & Odean (2008)；涨停、榜单与推送是注意力事件，见 [[why-retail-overtrade]] §3.4。
+
+**容易错**：把「最容易看见的股票」当成「最值得买的股票」；候选池被外部刺激决定本身就是偏差。
+
+### 博彩偏好
+
+**别名**：Lottery Preference、彩票偏好、寻求刺激
+
+**是什么**：对低价、高波动、小概率高回报资产的特殊偏好；也可能表现为把交易过程本身当作娱乐消费。
+
+**在本板块**：台湾合法赌博引入后股市交易量下降约 25%、日内交易者扣费后仅约 1% 正利润，见 [[why-retail-overtrade]] §3.5。
+
+**容易错**：与「高风险偏好」不等价；这是动机层面的解释，不等于临床成瘾诊断。
+
+### 投资者记忆偏差
+
+**别名**：Investor Memory Bias、积极记忆偏差、乐观记忆偏差
+
+**是什么**：对过往投资业绩的回忆系统性偏乐观，由「扭曲」（记得但美化）与「选择性遗忘」（忘了亏损交易）两条路径共同造成。
+
+**在本板块**：Walters & Fernbach (2021, *PNAS*) 与 Gödker et al. (2025, *RFS*) 的数值与干预结果见 [[why-retail-overtrade]] §3.6；对应纠正手段是「查账单而非凭记忆复盘」。
+
+**容易错**：把记忆当成复盘数据；记忆会被当前行情重构，牛市中过去的亏损褪色更多。
+
+### 预先承诺
+
+**别名**：Precommitment、Ulysses Contract、事先承诺
+
+**是什么**：在情绪与诱惑出现之前，主动限制自己未来的选择集，使当下理性决策不被后续冲动推翻（Elster, 2000）。
+
+**在本板块**：[[why-retail-overtrade]] §6 的卖出规则、总量上限、触发价冻结；[[position-decision-framework]] §8 的事前记录模板；[[00-Daily-Track]] 的预测冻结机制。
+
+**容易错**：只写「计划」不写「触发条件与不得事后上调的约束」，等于没有承诺。
+
+### 前景理论
+
+**别名**：Prospect Theory、展望理论
+
+**是什么**：Kahneman & Tversky (1979) 描述不确定条件下选择的理论：以参照点评价损益，价值函数在盈利区为凹、亏损区为凸，且损失痛感约为等额盈利快感的两倍；概率权重亦非线性。
+
+**在本板块**：[[investment-knowledge-base#处置效应|处置效应]]的理论基础，见 [[why-retail-overtrade]] §3.3；[[position-decision-framework]] §7 的检查清单。
+
+**容易错**：把「参照点」固定为买入价；[[investment-knowledge-base#空仓检验|空仓检验]]正是为剥离它而设。
+
+### 心理账户
+
+**别名**：Mental Accounting、心理帐户
+
+**是什么**：Thaler (1985) 提出：人把资金按来源、用途或持仓分别归类，对不同「账户」使用不同决策规则，而不是统一按组合总财富优化。
+
+**在本板块**：逐笔持仓的盈亏被单独编码，是处置效应与「回本执念」的来源；见 [[why-retail-overtrade]] §3.3 与 [[position-decision-framework]] §7。
+
+**容易错**：把「这只股票回本了」当成整体组合改善；应看总财富与机会成本。
+
+---
+
+## M. 交易系统与执行
+
+### 交易系统
+
+**别名**：Trading System、系统化交易、交易体系
+
+**是什么**：一组**事前写定、可复现**的规则集合，至少包含标的范围、信号定义、执行时点、仓位与止损、出场与再入场条件。它不等于「理念 + 几个指标 + 盘感」。
+
+**怎么算**：把每条规则改写成 `若 <可观测条件> 则 <唯一动作>`；存在互斥分支或需要临场解释的条款，即视为规则未定义完整。
+
+**在本板块**：评估框架见 [[trading-system-feasibility]]；本站不把任何均线规则视为已验证系统，[[nvda-backtest-discipline]] 的结论是「未找到可执行策略」。
+
+**容易错**：把「事后能解释每一笔盈亏」当成系统有效；可解释性不等于可证伪性。
+
+### 系统一致性
+
+**别名**：逻辑一致性、策略一致性、Consistency
+
+**是什么**：交易理念、逻辑、策略、技术与执行之间不出现互相抵消的规则。例如自称顺势却专门寻找抄底摸顶信号，或靠概率优势取胜却频繁主观提前移动止损。
+
+**怎么算**：逐条检查所有 If-Then 分支是否互斥，并统计过滤器覆盖比例；若「超买不入场」覆盖了全部强趋势时段，两条规则实际互相抵消。
+
+**在本板块**：[[trading-system-feasibility]] §6 给出三条一致性自检；[[why-retail-overtrade]] §6 的下单前七问是行为层面的执行保障。
+
+**容易错**：把「多个指标都指向同一方向」当成一致性；那是信号共振，不是逻辑自洽。
+
+### 趋势跟踪
+
+**别名**：Trend Following、趋势跟随、顺势交易
+
+**是什么**：依据标的**自身**过去一段时间的收益方向决定多空，不设定目标价。学术原型是时间序列动量（Moskowitz, Ooi & Pedersen, 2012）。
+
+**怎么算**：以过去 `L` 期超额收益的符号决定方向，按波动率倒数定仓；常用 `L = 1/3/12` 个月组合，而非单一参数。
+
+**在本板块**：[[trading-system-feasibility]] §4 将 AQR 的多市场证据与「单均线一直有效」的主张分开；本板块不执行趋势策略。
+
+**容易错**：把「逢低买入价值股」称为趋势跟踪；两者入场逻辑相反。趋势跟踪在震荡期连续小亏是机制成本，不是执行失误。
+
+### 突破
+
+**别名**：Breakout、向上突破、向下突破
+
+**是什么**：价格越过前期高点/低点或关键均线、区间边界的事件。它只是**入场触发条件**，不自带方向优势。
+
+**怎么算**：必须先声明价格口径（收盘价还是盘中价）、边界定义与确认方式；即时入场、收盘确认、回踩确认是三种不同策略。
+
+**在本板块**：[[trading-system-feasibility]] §5 列出七个判定维度与各自的代价；[[price-structure-stop-loss]] 讨论突破后的结构失效判定。
+
+**容易错**：用影线穿越冒充实体突破，或在失败后事后修改边界位置——这使规则不可证伪。
+
+### 假突破
+
+**别名**：False Breakout、多头陷阱、空头陷阱
+
+**是什么**：价格越过边界后未能延续、很快回到原区间内的事件。它是趋势策略的主要成本来源之一。
+
+**怎么算**：需事先定义「多久之内回到边界内」才算假突破；否则任何突破都可以事后重新归类。
+
+**在本板块**：[[trading-system-feasibility]] §5 强调二次确认降低假突破次数但推迟入场，验收标准是单位摩擦成本后的净期望，而非胜率。
+
+**容易错**：只统计假突破本身的频率，不统计被过滤掉的真突破；分子分母必须同时披露。
+
+### 盈亏比
+
+**别名**：Reward-to-Risk Ratio、风险报酬比、R:R
+
+**是什么**：平均盈利与平均亏损的比值，是决定保本胜率的核心参数；单独看胜率无法判断系统期望。
+
+**怎么算**：以 `R` 为单位，`E = p·R − (1−p) − c`，保本胜率 `p* = (1+c)/(1+R)`。例：`R=2`、`c=0` 时 `p*=33.33%`；`c=0.2R` 时 `p*=40%`。
+
+**在本板块**：[[trading-system-feasibility]] §3.4 给出完整表格并与 [[investment-knowledge-base#凯利公式|凯利公式]] 上界对照；[[position-decision-framework]] §L3 提醒凯利未扣成本。
+
+**容易错**：用目标盈亏比代替实际实现盈亏比；止损滑点与提前出场都会改变实际分布。
+
+### 资金管理
+
+**别名**：Money Management、资金与风险管理
+
+**是什么**：决定「押多少」的规则集合，核心是单笔风险预算、组合风险预算与集中度上限；与「押对方向」相互独立。
+
+**怎么算**：`w = r / d`，其中 `r` 为单笔账户风险预算、`d` 为入场到止损的距离比例；最终仓位取 `min(r/d, w_max)`。
+
+**在本板块**：[[trading-system-feasibility]] §3 给出连亏概率与回撤复原运算；本站硬约束见 [[risk-management]] 与 [[structure-checklist]]。
+
+**容易错**：把「仓位占账户比例」当作风险控制本身；若止损距离翻倍，同样的仓位比例对应两倍风险。
+
+### 参数敏感性
+
+**别名**：Parameter Sensitivity、参数稳健性
+
+**是什么**：策略绩效对参数微小改动的稳定程度；只在单个精确参数点有效的结果通常来自噪声拟合。
+
+**怎么算**：在参数邻域内成批测试并画绩效曲面，若把 3.0 改成 2.8 就失效，判定为不稳定；同时记录全部试验次数供 [[investment-knowledge-base#DSR|DSR]] 使用。
+
+**在本板块**：[[trading-system-feasibility]] §7.3；[[nvda-backtest-discipline]] 的逐折结果为真实反例（冠军折在下一轮 8/8 垫底）。
+
+**容易错**：把「最优点更高」当成「策略更好」；应选择稳健区间的中部，而非峰值。
+
+### 多周期共振
+
+**别名**：多时间框架共振、Resonance
+
+**是什么**：不同时间周期的信号方向一致。它是交易者常用的过滤条件，但「一致」本身不提供额外收益，需要单独检验。
+
+**怎么算**：固定周期档位（如日线/60 分钟/15 分钟），统计各档信号同向时的后续收益，与单档信号比较；禁止事后换档。
+
+**在本板块**：[[trading-system-feasibility]] §5 把它列为新增假设之一；[[structure-quick-check]] 规定周期不可混用。
+
+**容易错**：「多个指标同向」不等于「多个周期同向」，更不等于逻辑一致性；三者是不同概念。
+
+### 夜盘
+
+**别名**：Night Session、夜盘交易
+
+**是什么**：常规交易时段之外的夜间交易时段，常见于期货市场；其流动性、参与者结构与隔夜外盘影响均与日盘不同。
+
+**怎么算**：回测中需单独处理夜盘与日盘之间的价格跳空，并计入不同的保证金与展期成本。
+
+**在本板块**：[[trading-system-feasibility]] §4 将其列为品种筛选五维度之一；跳空口径见 [[investment-knowledge-base#开盘缺口|开盘缺口]]。
+
+**容易错**：把夜盘与日盘拼接成连续价格序列却不处理时段边界；止损在跳空面前不是价格保证，只是下一笔成交的计划。
+
+---
+
 ## 参考与延伸阅读
 
 > 学术与官方来源按用途分组；完整 URL 与教程路径见 [[nvda-quant-data-sources]]，入门书单见 [[resources]]。以下均为方法依据，**不代表本板块采纳其结论**。
@@ -1628,6 +2289,9 @@ tags: [investment, glossary, reference, nvda, quant]
 | 日内与隔夜 | Berkman, Koch, Tuttle & Zhang (2012)；Gao, Han, Li & Zhou (2018)；Lou, Polk & Skouras (2019, *JFE*) | 开盘缺口、缺口回补率、收盘对收盘收益 |
 | 回测与多重检验 | Bailey & López de Prado (2014) *The Deflated Sharpe Ratio*；Bailey et al. (2017) *PBO*；López de Prado (2018) *AFML* ch.7 / ch.12 | DSR、PBO、Walk-forward、CPCV |
 | 概率评分 | Brier (1950)；Gneiting & Raftery (2007) *Strictly Proper Scoring Rules*；Dimitriadis, Gneiting & Jordan (2021) CORP | Brier 分数、RPS、校准、严格适当评分规则 |
+| 行为金融与交易行为 | Kahneman & Tversky (1979) *Prospect Theory*；Thaler (1985) *Mental Accounting*；Shefrin & Statman (1985)；Odean (1998/1999)；Barber & Odean (2000, 2001, 2008)；Barber, Lee, Liu & Odean (2009)；Gervais & Odean (2001)；Grinblatt & Keloharju (2009)；Walters & Fernbach (2021, *PNAS*)；Bar-Eli et al. (2007)；Langer (1975)；Elster (2000)。完整分级见 [[why-retail-overtrade]] §9 | L 类全部词条、信噪比、处置效应 |
+| 交易系统与验证 | Brock, Lakonishok & LeBaron (1992), *JF*；Sullivan, Timmermann & White (1999)；Moskowitz, Ooi & Pedersen (2012), *JFE*；Hurst, Ooi & Pedersen (2017), *JPM*；Granville (1960)；Bailey & López de Prado (2014), *JPM*；Bailey et al. (2017), *JCF*；Kelly (1956)。完整分级见 [[trading-system-feasibility]] §10 | M 类全部词条、DSR、PBO、Walk-forward、凯利公式 |
+| 指数基金与 ETF 跟踪 | [Vanguard 官方基金资料](https://fund-docs.vanguard.com/FA0968_MX.pdf?product-type=ETF)（as of 2026-09-30）；[IOSCO FR06/13 (2013)](https://www.iosco.org/library/pubdocs/pdf/ioscopd414.pdf)；ESMA/2012/832 与 ESMA/2014/937；CFA Level II *Portfolio Management* — Tracking Error；Elton, Gruber, Comer & Li (2002), DOI 10.1086/339891（**需核实原文**） | 跟踪偏离、跟踪误差、完全复制、管理费率、净值、折溢价、总回报指数 |
 | 官方一手数据 | [SEC EDGAR](https://www.sec.gov/edgar)、[NVIDIA IR](https://investor.nvidia.com/)、[Fed FOMC Calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)、[CBOE](https://www.cboe.com/)、[NYSE Hours](https://www.nyse.com/markets/hours-calendars)、[FRED](https://fred.stlouisfed.org/)、[CME FedWatch](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html)、[BIS](https://www.bis.gov/)、[Congress.gov](https://www.congress.gov/) | 财年、财报、FOMC、出口管制、交易日历 |
 
 ---

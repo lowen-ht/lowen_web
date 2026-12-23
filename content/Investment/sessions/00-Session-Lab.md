@@ -7,7 +7,7 @@ tags: [investment, nvda, session, learning, prediction]
 
 > **这是做什么的**：每个美股交易日**开[[investment-knowledge-base#盘前盘后交易|盘前]]**，对 NVDA 当日「收盘对收盘」涨跌给出**[[investment-knowledge-base#概率分布|概率分布]]**；**下一个交易日开盘前**，自动对上一次预测打分、分析误差原因，并把经验写进独立文件。目标不是「猜对」，而是**训练[[investment-knowledge-base#校准|校准能力]]**（calibration）——让说「70%」的时候，长期真的发生约 70%。
 >
-> **本板块不是交易系统**，不产生买卖指令，不构成投资建议。
+> **本板块不是[[investment-knowledge-base#交易系统|交易系统]]**，不产生买卖指令，不构成投资建议。
 
 ---
 
@@ -24,7 +24,7 @@ tags: [investment, nvda, session, learning, prediction]
 
 - 2026-11-01 已切换 EST，故 **2026-11-06 开盘为北京时间 22:30**。
 - [[investment-knowledge-base#NYSE 交易日历|半日市]]（感恩节后一日 13:00 ET、圣诞前夜 13:00 ET）与[[investment-knowledge-base#休市日|休市日]]见 [NYSE 官方日历](https://www.nyse.com/markets/hours-calendars)；程序内置 2026–2027 休市表，休市日**跳过、不生成预测**。
-- 美东 **08:30**（北京时间 21:30 / 22:30）常发布[[investment-knowledge-base#非农就业报告|非农]]、[[investment-knowledge-base#CPI|CPI]] 等数据，可能落在预测发布之后、开盘之前。这是**刻意保留的设计**：预测必须写清「若数据超预期会怎样」的情景分支，而不是等数据出来再写方向——否则就变成事后解释。
+- 美东 **08:30**（北京时间 21:30 / 22:30）常发布[[investment-knowledge-base#非农就业报告|非农]]、[[investment-knowledge-base#CPI|CPI]] 等数据，可能落在预测发布之后、开盘之前。这是**刻意保留的设计**：预测必须写清「若数据超预期会怎样」的[[investment-knowledge-base#情景树|情景分支]]，而不是等数据出来再写方向——否则就变成事后解释。
 
 ## 2. 四条铁律
 
@@ -70,7 +70,7 @@ tags: [investment, nvda, session, learning, prediction]
 | 方向命中 | `P(涨)>=0.5` 与实际涨跌符号是否一致 | 最直观，但容易被 50/50 糊弄 |
 | **[[investment-knowledge-base#Brier 分数\|多分类 Brier]]** | `Σ(pₖ−oₖ)²/2` | **[[investment-knowledge-base#严格适当评分规则\|严格适当评分规则]]**：只有报真实概率才使期望得分最优，无法靠装自信刷分 |
 | **[[investment-knowledge-base#RPS\|RPS]]** | 有序累计概率误差 | 惩罚「错得离谱」：预测暴跌却大涨，比预测小跌更糟 |
-| 80% 区间覆盖 | 实际档位是否落在区间内 | 长期显著低于 80% = 过度自信 |
+| 80% 区间覆盖 | 实际档位是否落在区间内 | 长期显著低于 80% = [[investment-knowledge-base#过度自信\|过度自信]] |
 | 期望收益绝对误差 | `\|E[r]−实际\|` | 检查中心估计是否系统性偏移 |
 
 > 来源：Brier (1950)；Gneiting & Raftery (2007) 严格适当评分规则；Brier 分解 = 校准 − [[investment-knowledge-base#分辨力|分辨力]] + 不确定性。**样本 <30 时任何[[investment-knowledge-base#方向命中率|命中率]]都不具统计意义**，记分板会明确标注。

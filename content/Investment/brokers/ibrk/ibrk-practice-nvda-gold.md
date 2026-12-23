@@ -34,7 +34,7 @@ tags: [investment, broker, ibkr, nvda, gold]
 ## 四、实操纪律
 
 - 买卖前先想清楚：为什么买、打算持有多久、亏多少止损。
-- 不要一次满仓；可结合 [[dollar-cost-averaging]] 分批建仓。
+- 不要一次满仓；可结合 [[dollar-cost-averaging]] [[investment-knowledge-base#分批建仓|分批建仓]]。
 - 记录每笔交易的逻辑与结果，形成自己的复盘。
 
 ## 延伸阅读

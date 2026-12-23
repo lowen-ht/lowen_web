@@ -5,7 +5,7 @@ tags: [investment, glossary]
 
 # 投资术语表
 
-> **本页保留为速查清单。** 完整解释见 [[investment-knowledge-base|投资与量化知识库]]（10 类 153 条，按「是什么 → 怎么算 → 在本板块 → 容易错」四层展开，并附学术与官方来源）。下列可点击的名词均已指向对应词条。
+> **本页保留为速查清单。** 完整解释见 [[investment-knowledge-base|投资与量化知识库]]（11 类 189 条，按「是什么 → 怎么算 → 在本板块 → 容易错」四层展开，并附学术与官方来源）。下列可点击的名词均已指向对应词条。
 
 - **[[investment-knowledge-base#资产配置|Asset Allocation]]（资产配置）**：在大类资产间分配资金，决定长期收益的主要来源。
 - **[[investment-knowledge-base#牛市与熊市|Bull / Bear]]（牛市/熊市）**：价格长期上涨/下跌的市场。

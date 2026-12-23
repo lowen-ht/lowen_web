@@ -16,7 +16,7 @@ tags: [investment, strategy]
 ## 适合什么
 
 - 高波动、长期向上的资产：**NVDA、黄金**都适合用[[investment-knowledge-base#定投|定投]]降低择时风险。
-- 工薪族用工资结余分批建仓，体验更平稳。
+- 工薪族用工资结余[[investment-knowledge-base#分批建仓|分批建仓]]，体验更平稳。
 
 ## 定投 vs 一次性投入
 

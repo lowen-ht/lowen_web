@@ -34,7 +34,7 @@ tags: [investment, asset, nvda]
 
 - **估值高**：高预期已计入价格，任何增速放缓都会被严惩。
 - **客户集中**：约 45% 收入来自少数 [[investment-knowledge-base#CSP|hyperscaler]]，资本开支若减速影响大。
-- **中国[[investment-knowledge-base#出口管制|出口管制]]**：美国对华先进芯片（如 H20）限制，[[investment-knowledge-base#业绩指引|公司指引]]已**剔除中国数据中心收入**——这是明确的地缘风险。
+- **中国[[investment-knowledge-base#出口管制|出口管制]]**：美国对华先进芯片（如 H20）限制，[[investment-knowledge-base#业绩指引|公司指引]]已**剔除中国数据中心收入**——这是明确的[[investment-knowledge-base#地缘政治风险|地缘风险]]。
 - **竞争**：云厂商自研芯片（ASIC）、AMD 等。
 - **周期性**：半导体与 AI 开支有周期，且 [[investment-knowledge-base#GPU 架构代号|Blackwell]] 供应紧张可能逐步缓解。
 

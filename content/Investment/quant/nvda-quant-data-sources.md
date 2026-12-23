@@ -41,7 +41,7 @@ tags: [investment, nvda, quant, resources, sources]
 | [[investment-knowledge-base#CFO Commentary\|CFO Commentary]]、电话会、财报日公告 | [NVIDIA Investor Relations](https://investor.nvidia.com/)、[NVIDIA Newsroom](https://nvidianews.nvidia.com/) | `A` | Q3 [[investment-knowledge-base#财年\|FY2027]] 日期（11-17）、$1,080 亿指引、[[investment-knowledge-base#毛利率\|毛利率]] 74% |
 | [[investment-knowledge-base#FOMC\|FOMC]] 日历与[[investment-knowledge-base#点阵图\|点阵图]] | [Federal Reserve FOMC Calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) | `A` | 12-08~09 FOMC、会议纪要、利率路径 |
 | 利率与宏观序列 | [FRED](https://fred.stlouisfed.org/) | `A` | 10Y [[investment-knowledge-base#实际利率\|实际利率]]、信用利差（长久期成长股[[investment-knowledge-base#贴现率\|贴现率]]） |
-| 加息概率 | [CME FedWatch](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html) | `B` | 12 月加息概率（当前约 80~82%） |
+| [[investment-knowledge-base#加息与降息\|加息]]概率 | [CME FedWatch](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html) | `B` | 12 月加息概率（当前约 80~82%） |
 | [[investment-knowledge-base#隐含波动率\|期权隐含波动率]] / VIX 方法论 | [CBOE](https://www.cboe.com/)（*What Options Data May Indicate About Mag 7 Earnings*） | `A`/`B` | 事件[[investment-knowledge-base#隐含波幅\|隐含波幅]]、[[investment-knowledge-base#IV crush\|IV crush]]、幅度≠方向 |
 | 交易日历与[[investment-knowledge-base#NYSE 交易日历\|半日市]] | [NYSE Holidays & Trading Hours](https://www.nyse.com/markets/hours-calendars) | `A` | 2026–2027 [[investment-knowledge-base#休市日\|休市]]表、开盘/收盘北京时间换算 |
 | 立法 / [[investment-knowledge-base#出口管制\|出口管制]]状态 | [Congress.gov](https://www.congress.gov/)、[BIS](https://www.bis.gov/) | `A` | [[investment-knowledge-base#政策状态机\|政策状态机]]（表态 → 文本 → 执行） |
