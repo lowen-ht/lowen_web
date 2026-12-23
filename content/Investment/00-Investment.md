@@ -60,7 +60,7 @@ tags: [investment, learning]
 
 **核心文档**
 
-0. [[investment-knowledge-base|投资与量化知识库]] — 全站术语解释入口（12 类 201 条；正文名词可点击跳转）
+0. [[investment-knowledge-base|投资与量化知识库]] — 全站术语解释入口（13 类 211 条；正文名词可点击跳转）
 1. [[nvda-quant-signals]] — 量化信号体系（主文档：七层信号栈、8 个核心信号、[[investment-knowledge-base#口径元数据|口径元数据]]规范）
 2. [[nvda-signal-dictionary]] — 信号字典速查（公式 / 窗口 / 当前值 / 阈值 / 失效条件）
 3. [[nvda-backtest-discipline]] — 含成本 walk-forward 回测与真实实证结果（[[investment-knowledge-base#DSR|DSR]] 0.566，不显著）

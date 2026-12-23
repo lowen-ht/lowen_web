@@ -17,7 +17,12 @@ replit.nix
 content/Investment/code/
 content/**/code/
 **/__pycache__/
+*.py
 *.py[cod]
+content/**/*.csv
+content/**/*.ipynb
+.dsh_tmp/
+reading/_extract/
 .venv/
 **/.env
 **/.env.*

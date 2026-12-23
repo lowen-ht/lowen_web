@@ -67,7 +67,7 @@ title: 快速判断当前结构：30 秒人工流程 + 自动扫描脚本
 
 ```bash
 cd content/Investment/code
-PY=C:/Users/14160/.workbuddy/binaries/python/versions/3.13.12/python.exe
+PY=python3
 
 # 自检（19 项：确认滞后、未收线 bar、交替过滤、上升/下降判定、影线 vs 实体收破、双口径分离）
 "$PY" structure_check.py --self-test
@@ -106,7 +106,7 @@ PY=C:/Users/14160/.workbuddy/binaries/python/versions/3.13.12/python.exe
 
 ```bash
 cd content/Investment/code
-PY=C:/Users/14160/.workbuddy/binaries/python/versions/3.13.12/python.exe
+PY=python3
 
 "$PY" structure_watch.py --symbol NVDA                       # watch，默认 60 秒
 "$PY" structure_watch.py --symbol NVDA --interval 30         # 30 秒刷新
